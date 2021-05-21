@@ -657,14 +657,6 @@ duration before returning. Thus it essentially combines services 31 and 32.
 
 This service requires four parameters as follows:
 
-<table>
-
-<tbody>
-
-<tr>
-
-<td>
-
 ### pitch ($a0)
 
 * Accepts a positive byte value (0-127) that denotes a pitch as it would be represented in MIDI*   Each number is one
@@ -672,46 +664,18 @@ This service requires four parameters as follows:
   88 key piano begins at 9-A and ends at 108-C).*   If the parameter value is outside this range, it applies a default
   value 60 which is the same as middle C on a piano.*   From middle C, all other pitches in the octave are as follows:
 
-<table>
+*   61 = C# or Db*   62 = D*   63 = D# or Eb*   64 = E or Fb
 
-<tbody>
+*   65 = E# or F*   66 = F# or Gb*   67 = G*   68 = G# or Ab
 
-<tr>
-
-<td>*   61 = C# or Db*   62 = D*   63 = D# or Eb*   64 = E or Fb</td>
-
-<td>*   65 = E# or F*   66 = F# or Gb*   67 = G*   68 = G# or Ab</td>
-
-<td>*   69 = A*   70 = A# or Bb*   71 = B or Cb*   72 = B# or C</td>
-
-</tr>
-
-</tbody>
-
-</table>
+*   69 = A*   70 = A# or Bb*   71 = B or Cb*   72 = B# or C
 
 * To produce these pitches in other octaves, add or subtract multiples of 12.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
 
 ### duration in milliseconds ($a1)
 
 * Accepts a positive integer value that is the length of the tone in milliseconds.*   If the parameter value is
   negative, it applies a default value of one second (1000 milliseconds).
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
 
 ### instrument ($a2)
 
@@ -831,14 +795,6 @@ This service requires four parameters as follows:
   see [www.midi.org/about-midi/gm/gm1sound.shtml](http://www.midi.org/). The General MIDI channel 10 percussion key map
   is not relevant to the toneGenerator method because it always defaults to MIDI channel 1.
 
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
 ### volume ($a3)
 
 * Accepts a positive byte value (0-127) where 127 is the loudest and 0 is silent. This value denotes MIDI velocity which
@@ -847,12 +803,7 @@ This service requires four parameters as follows:
   like a keyboard. Most MIDI synthesizers will translate this into volume on a logarithmic scale in which the difference
   in amplitude decreases as the velocity value increases.*   Note that velocity value on more sophisticated synthesizers
   can also affect the timbre of the tone (as most instruments sound different when they are played louder or softer)
-  .</td>
+  .
 
-</tr>
-
-</tbody>
-
-</table>
 
 System service 31 was developed and documented by Otterbein student Tony Brock in July 2007.
