@@ -1,5 +1,3 @@
-# Acknowledgements
-
 Pete and Ken would like to acknowledge the many helpful contributors to MARS.
 It has succeeded beyond our wildest expectations and for this we are grateful. 
 Its success would not be possible without your feedback, suggestions, and assistance.
